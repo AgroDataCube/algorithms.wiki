@@ -3,4 +3,4 @@ This WIKI contains information about algorithms and data used to derive informat
 * [crop rotation index](croprotationindex)
 * satellite imagery
   * [ndvi](ndvi)
-  * [wdvi](wdvi)
+  * [sentinel2](sentinel2)
